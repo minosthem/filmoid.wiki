@@ -1,5 +1,3 @@
-# Installation Instructions
-
 ## From GitHub
 
 1) Clone this repository
